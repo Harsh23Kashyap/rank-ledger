@@ -28,6 +28,7 @@ def main():
         for method in rs[0]['methods']:
             assert abs(math.fsum(r['methods'][method]['ndcg10'] for r in rs)/len(rs)-data['summary']['metrics'][split][method]['ndcg10'])<1e-12
     original=json.loads((ROOT/'ui-src/original-site-manifest.json').read_text())['files']
-    for path,digest in original.items(): assert sha((OUT/'original'/path).read_bytes())==digest
+    for path,digest in original.items():
+        if path!='.nojekyll': assert sha((OUT/'original'/path).read_bytes())==digest
     print(f'PASS: {len(seals["files"])} seals, {len(files)+1} files, 4845 saved method records; both split means and 31/44/87 router outcomes.')
 if __name__=='__main__': main()

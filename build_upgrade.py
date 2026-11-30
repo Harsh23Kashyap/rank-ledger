@@ -30,6 +30,7 @@ def main():
         for name in original:
             assert not Path(name).is_absolute() and '..' not in Path(name).parts
             raw=archive.read(name);assert sha(raw)==original[name]
+            if name=='.nojekyll': continue  # Build marker stays in the sealed archive; Pages excludes dotfiles.
             target=OUT/'original'/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
     raw=(json.dumps(evidence(),separators=(',',':'),allow_nan=False)+'\n').encode()
     (OUT/'evidence.json').write_bytes(raw)
@@ -40,7 +41,6 @@ def main():
     (OUT/'evidence').mkdir()
     for name in ['FINDINGS.md','PROTOCOL.md','NOTICES.md']: shutil.copy2(ROOT/name,OUT/'evidence'/name)
     for name in ['summary.json','independent-validation.json']: shutil.copy2(ROOT/'evidence'/name,OUT/'evidence'/name)
-    (OUT/'.nojekyll').touch()
     files={str(p.relative_to(OUT)):sha(p.read_bytes()) for p in sorted(OUT.rglob('*')) if p.is_file()}
     (OUT/'manifest.json').write_text(json.dumps({'files':files},indent=2)+'\n')
     print(f'Built {len(files)+1} files; all {len(seals["files"])} original seals preserved.')
