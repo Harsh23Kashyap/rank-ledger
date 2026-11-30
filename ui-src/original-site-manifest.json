@@ -1,0 +1,11 @@
+{
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app.js": "90cf108230e288361d71414513a5d81ee8a70ed2588b5d58991cc2b9dd3a7ff0",
+    "data.json": "7fcf5901e657dce9c53a1ac7126cfa392db2091d304b5e8bdbc485b737cffd38",
+    "data.json.gz": "19581df7501490dc67d2e9c94bb64d412aa1b267b10e8cad2f87679a96c02eb6",
+    "index.html": "1a2a3ad3786d3354d9df3f93271bcea93b4d31a6cb6a9ebb421da6170cd256e9",
+    "review.js": "27a89d3e7b1bf627f714fc5e447cf99ea859ecc45d7bcd91765aaf96d183103c",
+    "style.css": "615f111fee2ea6b62ac8e5e5ef9e212a28e776a56ad2d9521fc70f41e7da1aef"
+  }
+}

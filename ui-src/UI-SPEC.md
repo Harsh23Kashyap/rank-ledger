@@ -1,0 +1,3 @@
+# Ranking regression budget
+
+Lead with fixed fusion winning and router uncertainty. Use existing navy/citrus palette, system font and page/source/text tools. A distinct full-cohort acceptance memo compares15saved method views against fixed fusion, with numeric reader criteria and a separately filtered review queue. Keep all162held-out queries by default; offer161calibration explicitly descriptive. Unknown judgments are not irrelevant. Export source-bound metrics and reviewer context without private text. Original7-file application and gzip/plaintext fallback stay byte-identical underoriginal/.

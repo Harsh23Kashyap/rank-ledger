@@ -1,0 +1,125 @@
+{
+  "baseline": "2808b1cbc8c7970bd8aa4b5c0e4ed568a81641c9",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "870d372de2809829790eaa4ee2cbc50fcacf00628a2b09e01ab109419c5ab3e8"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "fa40415ff09ba32ef87d4debd5ceaead93ae08e3e8ccfbd904deb03e87ead756"
+    },
+    {
+      "path": "FINDINGS.md",
+      "sha256": "d55b9c64aa1eff89f00da197f40681eb09f0d40c0241479a1407de8bdf1d88fa"
+    },
+    {
+      "path": "NOTICES.md",
+      "sha256": "90c00318cf7e4b461c14136b9687c876785ab902fcb1e5a07896e25c0186b521"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "3ba1d29da3f5a375c0d4711d3600136b5b2313a476dc42c8971ce1181caa2a06"
+    },
+    {
+      "path": "README.md",
+      "sha256": "911e4d69f64bbd89ec280822a747dfdb07afa8f588d1664a95800f28b5b94ff7"
+    },
+    {
+      "path": "evidence/execution.json",
+      "sha256": "fb81de14c1134f9ef44cb3a7e12abefff4f4769de2543b89478f2419faaeb304"
+    },
+    {
+      "path": "evidence/independent-validation.json",
+      "sha256": "185afb8fb5f7a44267a29f9a30a08040474687bb4264a900ef4032cafc65d48f"
+    },
+    {
+      "path": "evidence/private-source-identities.json",
+      "sha256": "5de675de85fa3d092e1cf2b6fa5a0cacc56b80296158ed3c6b3111eb9241b313"
+    },
+    {
+      "path": "evidence/projection.json",
+      "sha256": "7fcf5901e657dce9c53a1ac7126cfa392db2091d304b5e8bdbc485b737cffd38"
+    },
+    {
+      "path": "evidence/selection.json",
+      "sha256": "a2c76532bf8afeba619a39667deb923b58852fab0256ebc4a15ccd79ac2f1501"
+    },
+    {
+      "path": "evidence/summary.json",
+      "sha256": "0b6e64ced364aa425581c4668d36232f462fc104d8914283af8ab7f62560bd45"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8bbafae198b2a333f3fc024bbb69445f7da1eb033c0527743472d6615db783a7"
+    },
+    {
+      "path": "reproduction/cohort.json",
+      "sha256": "bff5ab58e6a155a67ed753f6e3545f771a460f7635e03157b65bdc06f57d9174"
+    },
+    {
+      "path": "reproduction/freeze.json",
+      "sha256": "fb332e2f8f58aed217650ac1638e0f6663932570a4e06631b6a7b1700bea2aa3"
+    },
+    {
+      "path": "reproduction/prepare.py",
+      "sha256": "d52ce27609cee43ab6532af76f1bcde8d3b02a910badbfc84fd7f9976939a26b"
+    },
+    {
+      "path": "reproduction/source-identities.json",
+      "sha256": "a99cf74485078ee6f71fd4ad59d5bb1de46efbb98a20262c047095100ba23ae6"
+    },
+    {
+      "path": "reproduction/study.py",
+      "sha256": "a9d2db6445fa2547e7fcb9b58fad0de507aabf594904dfa8e71f9fc1fd168659"
+    },
+    {
+      "path": "reproduction/validate.py",
+      "sha256": "a69d8d259abaab48983ddc2d4d97c79608df00d72e3c8af8d3c366327760e2d0"
+    },
+    {
+      "path": "review_packet.py",
+      "sha256": "726c23f184ece331318e1158a0bdf7c73c8c81dcfba7612b466803b69e5111d1"
+    },
+    {
+      "path": "tests/review.test.mjs",
+      "sha256": "5d08e79f218ef6889099431d17d423d84afa33470e40e1e755861fe3e9229ed3"
+    },
+    {
+      "path": "website/UI-SPEC.md",
+      "sha256": "ef052e71fe78bd7267afe458f2ba710724193f935461201603525c3f239a7ab7"
+    },
+    {
+      "path": "website/app.js",
+      "sha256": "90cf108230e288361d71414513a5d81ee8a70ed2588b5d58991cc2b9dd3a7ff0"
+    },
+    {
+      "path": "website/audit.py",
+      "sha256": "39c702ccb17afa83bbe69cbdf2e854029e2d5aee43180316a41502f33bf22e35"
+    },
+    {
+      "path": "website/build.py",
+      "sha256": "5e01e4a0c6c30435dd00a25d74e8daf4f0afed1a0313ce0746bbd8a2d5a26e01"
+    },
+    {
+      "path": "website/editor.html",
+      "sha256": "9b27e61882e2845962fa2188a11dec2eb202981ad1936d878b5c625a993b7dc4"
+    },
+    {
+      "path": "website/index.html",
+      "sha256": "234dd3fe7a72e42d52be40f538991ee6e0c1d39e507dd71361d42385eb2bacca"
+    },
+    {
+      "path": "website/review.js",
+      "sha256": "27a89d3e7b1bf627f714fc5e447cf99ea859ecc45d7bcd91765aaf96d183103c"
+    },
+    {
+      "path": "website/style.css",
+      "sha256": "615f111fee2ea6b62ac8e5e5ef9e212a28e776a56ad2d9521fc70f41e7da1aef"
+    }
+  ]
+}
