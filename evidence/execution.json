@@ -1,0 +1,12 @@
+{
+  "elapsed_seconds": 3.713567666003655,
+  "numpy_version": "2.5.5",
+  "model_calls": 0,
+  "new_retrieval_calls": 0,
+  "saved_rank_inputs": 646,
+  "scientific_outputs": {
+    "selection.json": "a2c76532bf8afeba619a39667deb923b58852fab0256ebc4a15ccd79ac2f1501",
+    "per-query.jsonl": "8329887e50a5db523cb023ef3ce10eb2e485f5edc18697b75bcc1d2d37203c5c",
+    "summary.json": "0b6e64ced364aa425581c4668d36232f462fc104d8914283af8ab7f62560bd45"
+  }
+}

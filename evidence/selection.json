@@ -1,0 +1,16 @@
+{
+  "global_method": "weighted_rrf_01",
+  "global_calibration_ndcg10": 0.3839536900257975,
+  "router": {
+    "threshold": 0.1,
+    "low": "rrf",
+    "high": "bge",
+    "calibration_ndcg10": 0.38860061999594003,
+    "distinct_methods": 2
+  },
+  "fitting_queries": 161,
+  "test_queries": 162,
+  "options_evaluated": 1859,
+  "fitting_labels": "calibration only",
+  "heldout_summary_computed": false
+}

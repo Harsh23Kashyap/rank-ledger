@@ -1,0 +1,8 @@
+{
+  "PROTOCOL.md": "3ba1d29da3f5a375c0d4711d3600136b5b2313a476dc42c8971ce1181caa2a06",
+  "study.py": "a9d2db6445fa2547e7fcb9b58fad0de507aabf594904dfa8e71f9fc1fd168659",
+  "validate.py": "a69d8d259abaab48983ddc2d4d97c79608df00d72e3c8af8d3c366327760e2d0",
+  "inputs/saved-runs.jsonl.gz": "736685797ef5b7a98133d9ff6220152e58a8dd38111414828518819594908552",
+  "results/first-run/per-query.jsonl": "8329887e50a5db523cb023ef3ce10eb2e485f5edc18697b75bcc1d2d37203c5c",
+  "results/fresh-reproduction/per-query.jsonl": "8329887e50a5db523cb023ef3ce10eb2e485f5edc18697b75bcc1d2d37203c5c"
+}

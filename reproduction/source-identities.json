@@ -1,0 +1,22 @@
+{
+  "bm25": {
+    "source_relative_to_waterloo": "pyserini/runs/run.beir-bm25.nfcorpus.txt",
+    "bytes": 58418442,
+    "sha256": "c0c08cea3a43cae9b704677332744d1cbff35716f3d707c94b6ba00b135628dc"
+  },
+  "bge": {
+    "source_relative_to_waterloo": "pyserini/runs/run.beir.bge-base-en-v1.5.nfcorpus.txt",
+    "bytes": 134427059,
+    "sha256": "9e89cb3c389bf42e780533673d4bf40cb37f7fb515dda84671cbf05aee1bef72"
+  },
+  "qrels": {
+    "source_relative_to_waterloo": "data/nfcorpus/qrels/test.qrels",
+    "bytes": 304214,
+    "sha256": "9bdb36d05235ee8812006e70b1be76e6db7bf5eddd68549329be739c0236a51c"
+  },
+  "queries": {
+    "source_relative_to_waterloo": "data/nfcorpus/queries.tsv",
+    "bytes": 108933,
+    "sha256": "7f8b6467a2acdaa2608d0656a06b1936fcd23b192e7b46e5f1bd2dd393e05360"
+  }
+}

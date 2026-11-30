@@ -1,0 +1,11 @@
+{
+  "status": "before_first_new_fusion_router_execution",
+  "files": {
+    "PROTOCOL.md": "3ba1d29da3f5a375c0d4711d3600136b5b2313a476dc42c8971ce1181caa2a06",
+    "inputs/cohort.json": "bff5ab58e6a155a67ed753f6e3545f771a460f7635e03157b65bdc06f57d9174",
+    "inputs/source-identities.json": "a99cf74485078ee6f71fd4ad59d5bb1de46efbb98a20262c047095100ba23ae6",
+    "inputs/saved-runs.jsonl.gz": "736685797ef5b7a98133d9ff6220152e58a8dd38111414828518819594908552",
+    "study.py": "a9d2db6445fa2547e7fcb9b58fad0de507aabf594904dfa8e71f9fc1fd168659"
+  },
+  "prior_cohort_inspection_disclosed": true
+}

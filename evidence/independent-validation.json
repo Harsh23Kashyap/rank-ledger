@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "cases": 323,
+  "reconstructed_rankings": 4199,
+  "fitted_router_options": 1859,
+  "original_report_query_comparisons": {
+    "bm25": 308,
+    "bge": 323
+  },
+  "producer_imported": false,
+  "scope": [
+    "Independently reconstructs all rankings, metrics, calibration fit, route decisions and primary interval.",
+    "Uses frozen projected inputs; source extraction and labels are separate provenance gates.",
+    "Original report comparison is at retained printed precision."
+  ]
+}
