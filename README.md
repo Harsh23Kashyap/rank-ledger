@@ -11,3 +11,6 @@ Build with `python3 website/build.py`, check with `npm test` and `python3 websit
 This secondary split uses previously inspected benchmark data, separates query IDs rather than topic families, and demonstrates no inference-cost saving. Automatic benchmark judgments are not new medical expert labels. Unjudged does not mean irrelevant. Fusion is established work, not an invention claimed here.
 
 Professor Lin's completed onboarding and historical correspondence remain separate. No new email was sent. See PROTOCOL.md and FINDINGS.md for complete scientific limits.
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+

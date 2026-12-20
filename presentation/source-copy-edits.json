@@ -5,6 +5,10 @@
     "ui-src/template.html": {
       "before": "b9b963f6fa783b4dd0c8c876dcadc3f9503b449dc64012061be361bb3027c0c1",
       "after": "1dd294b2782e227f550c3b731162d681fd4234ad24fbd058e1895b54b108f4b8"
+    },
+    "README.md": {
+      "before": "911e4d69f64bbd89ec280822a747dfdb07afa8f588d1664a95800f28b5b94ff7",
+      "after": "106e60efd01940e94ffbdb0ef56424b60402f49833bed794f99283ec615f5abc"
     }
   }
 }
